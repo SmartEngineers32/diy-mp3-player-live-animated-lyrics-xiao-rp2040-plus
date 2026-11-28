@@ -1,10 +1,10 @@
 # 🎵 DIY MP3 Player with Animated OLED Lyrics
 
-[![Board](https://img.shields.io/badge/Board-Seeed%20XIAO%20RP2040%20Plus-2ea44f?style=for-the-badge)](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html)
-[![Speaker](https://img.shields.io/badge/Speaker-2W%206%CE%A9%20Enclosed-007ec6?style=for-the-badge)](https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html)
-[![Platform](https://img.shields.io/badge/IDE-Arduino%20RP2040-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://wiki.seeedstudio.com/XIAO-RP2040-with-Arduino/)
-[![Instagram Reel](https://img.shields.io/badge/Watch%20Demo-Instagram%20Reel-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/DgP3cJhTWPF/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+<a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html" target="_blank"><img src="https://img.shields.io/badge/Board-Seeed%20XIAO%20RP2040%20Plus-2ea44f?style=for-the-badge" alt="Board"></a>
+<a href="https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html" target="_blank"><img src="https://img.shields.io/badge/Speaker-2W%206%CE%A9%20Enclosed-007ec6?style=for-the-badge" alt="Speaker"></a>
+<a href="https://wiki.seeedstudio.com/XIAO-RP2040-with-Arduino/" target="_blank"><img src="https://img.shields.io/badge/IDE-Arduino%20RP2040-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Platform"></a>
+<a href="https://www.instagram.com/reel/DgP3cJhTWPF/" target="_blank"><img src="https://img.shields.io/badge/Watch%20Demo-Instagram%20Reel-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Reel"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License"></a>
 
 I built a portable DIY MP3 player with animated OLED lyrics and a built-in speaker! This project features 7 different, beautifully animated OLED visualizers perfectly synced to 4 viral songs, including:
 * **"Love Me Not"** by Ravyn Lenae
@@ -14,7 +14,7 @@ I built a portable DIY MP3 player with animated OLED lyrics and a built-in speak
 
 You can easily navigate through the tracks and animations using three simple control buttons: **Play/Pause**, **Next**, and **Previous**.
 
-> 🎬 **Watch the Build & Live Demo on Instagram:** [**Watch the Reel Here**](https://www.instagram.com/reel/DgP3cJhTWPF/)
+> 🎬 **Watch the Build & Live Demo on Instagram:** <a href="https://www.instagram.com/reel/DgP3cJhTWPF/" target="_blank">**Watch the Reel Here**</a>
 
 ---
 
@@ -22,8 +22,8 @@ You can easily navigate through the tracks and animations using three simple con
 
 | Component | Link / Notes |
 | :--- | :--- |
-| **Seeed Studio XIAO RP2040 Plus** | [Buy from Seeed Studio](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html) |
-| **Mono Enclosed Speaker (2W 6 Ohm)** | [Buy from Seeed Studio](https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html) |
+| **Seeed Studio XIAO RP2040 Plus** | <a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html" target="_blank">Buy from Seeed Studio</a> |
+| **Mono Enclosed Speaker (2W 6 Ohm)** | <a href="https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html" target="_blank">Buy from Seeed Studio</a> |
 | **DFRobot DFPlayer Mini** | MP3 audio decoder module |
 | **0.96" OLED Display (128x64, I2C)** | SSD1306 |
 | **3.7V Li-Po Battery** | Single-cell rechargeable battery |
@@ -98,6 +98,6 @@ Search for and install these via the **Arduino IDE Library Manager**:
 
 ## 🤝 Credits & License
 
-* Built by **[@SmartEngineers32](https://github.com/SmartEngineers32)** — [Watch the Instagram Reel](https://www.instagram.com/reel/DgP3cJhTWPF/)
-* Hardware supported by **[Seeed Studio](https://www.seeedstudio.com/)**: [XIAO RP2040 Plus](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html) & [Mono Enclosed Speaker (2W 6 Ohm)](https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html)
+* Built by **[@SmartEngineers32](https://github.com/SmartEngineers32)** — <a href="https://www.instagram.com/reel/DgP3cJhTWPF/" target="_blank">Watch the Instagram Reel</a>
+* Hardware supported by **<a href="https://www.seeedstudio.com/" target="_blank">Seeed Studio</a>**: <a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html" target="_blank">XIAO RP2040 Plus</a> & <a href="https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html" target="_blank">Mono Enclosed Speaker (2W 6 Ohm)</a>
 * Licensed under the [MIT License](LICENSE)
