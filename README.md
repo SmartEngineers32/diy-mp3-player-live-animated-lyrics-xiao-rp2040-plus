@@ -1,10 +1,13 @@
 # 🎵 DIY MP3 Player with Animated OLED Lyrics
 
-[![Board](https://img.shields.io/badge/Board-Seeed%20XIAO%20RP2040%20Plus-2ea44f?style=for-the-badge)](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html)
+[![Board](https://img.shields.io/badge/Main%20Board-Seeed%20XIAO%20RP2040%20Plus-2ea44f?style=for-the-badge)](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html)
+![Also Supports](https://img.shields.io/badge/Also%20Supports-ESP32%20%7C%20C3%20SuperMini%20%7C%20ESP8266-6f42c1?style=for-the-badge)
 [![Speaker](https://img.shields.io/badge/Speaker-2W%206%CE%A9%20Enclosed-007ec6?style=for-the-badge)](https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html)
 [![Platform](https://img.shields.io/badge/IDE-Arduino%20RP2040-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://wiki.seeedstudio.com/XIAO-RP2040-with-Arduino/)
 [![Instagram Reel](https://img.shields.io/badge/Watch%20Demo-Instagram%20Reel-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/DgP3cJhTWPF/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+
+> 💡 **Don't have the XIAO RP2040 Plus? No worries!** Ready-to-upload code and wiring for **Classic ESP32**, **ESP32-C3 SuperMini**, and **NodeMCU ESP8266** are also included right in this repository (`Code_for_ESP32`, `Code_for_ESP32_C3_SuperMini`, `Code_for_ESP8266`).
 
 I built a portable DIY MP3 player with animated OLED lyrics and a built-in speaker! This project features 7 different, beautifully animated OLED visualizers perfectly synced to 4 viral songs, including:
 * **"Love Me Not"** by Ravyn Lenae
@@ -20,8 +23,6 @@ You can easily navigate through the tracks and animations using three simple con
 
 ### ⚡ Why the XIAO RP2040 Plus?
 I chose the **Seeed Studio XIAO RP2040 Plus** for this build because of its ultra-compact thumb-sized form factor and its **built-in battery charger**. You can solder a 3.7V Li-Po battery directly to the back battery pads and recharge it straight through the board's USB-C port — no external charging module (like a TP4056) required!
-
-> 💡 **Have a different board?** You can still build this project! Separate ready-to-upload code folders are included right in this repository for **Classic ESP32**, **ESP32-C3 SuperMini**, and **NodeMCU ESP8266** (see the wiring table below).
 
 ---
 
