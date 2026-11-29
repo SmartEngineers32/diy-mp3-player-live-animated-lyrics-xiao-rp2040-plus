@@ -21,12 +21,7 @@ You can easily navigate through the tracks and animations using three simple con
 ### ⚡ Why the XIAO RP2040 Plus?
 I chose the **Seeed Studio XIAO RP2040 Plus** for this build because of its ultra-compact thumb-sized form factor and its **built-in battery charger**. You can solder a 3.7V Li-Po battery directly to the back battery pads and recharge it straight through the board's USB-C port — no external charging module (like a TP4056) required!
 
-> 💡 **Have a different board?** You can still build this project! I am also adding separate code and wiring setups for:
-> * **Classic ESP32 (30-pin / 38-pin)**
-> * **ESP32-C3 SuperMini**
-> * **NodeMCU ESP8266**
->
-> Dedicated code folders for each of these boards will be uploaded here separately so you can use whichever board you already own.
+> 💡 **Have a different board?** You can still build this project! Separate ready-to-upload code folders are included right in this repository for **Classic ESP32**, **ESP32-C3 SuperMini**, and **NodeMCU ESP8266** (see the wiring table below).
 
 ---
 
@@ -34,7 +29,7 @@ I chose the **Seeed Studio XIAO RP2040 Plus** for this build because of its ultr
 
 | Component | Link / Notes |
 | :--- | :--- |
-| **Seeed Studio XIAO RP2040 Plus** | [Buy from Seeed Studio](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html) |
+| **Seeed Studio XIAO RP2040 Plus** | [Buy from Seeed Studio](https://www.seeedstudio.com/Seeed-Studio-XIAO-RP2040-Plus-p-6932.html) *(or use ESP32 / ESP32-C3 / ESP8266)* |
 | **Mono Enclosed Speaker (2W 6 Ohm)** | [Buy from Seeed Studio](https://www.seeedstudio.com/Mono-Enclosed-Speaker-2W-6-Ohm-p-2832.html) |
 | **DFRobot DFPlayer Mini** | MP3 audio decoder module |
 | **0.96" OLED Display (128x64, I2C)** | SSD1306 |
@@ -45,7 +40,7 @@ I chose the **Seeed Studio XIAO RP2040 Plus** for this build because of its ultr
 
 ---
 
-## 🔌 Connection Diagram
+## 🔌 Connection Diagram (XIAO RP2040 Plus)
 
 ![Seeed Studio XIAO RP2040 Plus MP3 Player Circuit Diagram](assets/xiao-rp2040-plus-mp3-player-circuit-diagram.png)
 
@@ -68,6 +63,24 @@ I chose the **Seeed Studio XIAO RP2040 Plus** for this build because of its ultr
 | **Battery +** | Slide Switch → `BAT+` and DFPlayer `VCC` |
 
 *(Note: Keep the slide switch ON while charging via USB-C).*
+
+---
+
+## 🔄 Wiring for Other Boards (Optional)
+
+If you are building this with an **ESP32**, **ESP32-C3 SuperMini**, or **NodeMCU ESP8266**, open the matching folder and wire the pins below *(connect the other leg of all 3 buttons to `GND`, and Speaker `+` / `−` to DFPlayer `SPK1` / `SPK2`)*:
+
+| Component | Classic ESP32 | ESP32-C3 SuperMini | NodeMCU ESP8266 |
+| :--- | :--- | :--- | :--- |
+| **Code Folder** | `ESP32_MP3_Player` | `ESP32_C3_SuperMini_MP3_Player` | `ESP8266_MP3_Player` |
+| **OLED VCC / GND** | `3V3` / `GND` | `3V3` / `GND` | `3V3` / `GND` |
+| **OLED SDA / SCL** | `GPIO 21` / `GPIO 22` | `GPIO 5` / `GPIO 6` | `D2` / `D1` |
+| **DFPlayer VCC / GND** | `5V (VIN)` / `GND` | `5V` / `GND` | `5V (VIN)` / `GND` |
+| **DFPlayer RX** | `GPIO 17 (TX2)` | `GPIO 10` | `D3` |
+| **DFPlayer TX** | `GPIO 16 (RX2)` | `GPIO 7` | `D4` |
+| **Prev Button** | `GPIO 25` | `GPIO 0` | `D5` |
+| **Play/Pause Button** | `GPIO 26` | `GPIO 1` | `D6` |
+| **Next Button** | `GPIO 27` | `GPIO 3` | `D7` |
 
 ---
 
@@ -95,6 +108,7 @@ Search for and install these via the **Arduino IDE Library Manager**:
 
 ## 💻 Arduino IDE Setup & Upload
 
+### For Seeed Studio XIAO RP2040 Plus:
 1. In Arduino IDE, go to **File → Preferences** and add this URL to **Additional Boards Manager URLs**:
    ```text
    https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
@@ -102,9 +116,10 @@ Search for and install these via the **Arduino IDE Library Manager**:
 2. Go to **Tools → Board → Boards Manager**, search for **`arduino-pico`**, and install **Raspberry Pi Pico/RP2040/RP2350** by Earle F. Philhower, III.
 3. Open `XIAO_RP2040_MP3_Player/XIAO_RP2040_MP3_Player.ino`.
 4. Select **Tools → Board → Raspberry Pi RP2040 Boards → Seeed XIAO RP2040**.
-5. Select your COM Port and click **Upload**.
+5. Select your COM Port and click **Upload**. *(If the port doesn't show up, hold the BOOT button while plugging in the USB cable, then click Upload).*
 
-*(Note: If the port doesn't show up, hold the BOOT button while plugging in the USB cable, then click Upload).*
+### For ESP32 / ESP32-C3 SuperMini / ESP8266:
+* Open the `.ino` file inside your board's folder, select **ESP32 Dev Module** *(for Classic ESP32)*, **ESP32C3 Dev Module** *(for C3 SuperMini)*, or **NodeMCU 1.0 (ESP-12E Module)** *(for ESP8266)* under **Tools → Board**, and click **Upload**.
 
 ---
 
