@@ -72,7 +72,7 @@ If you are building this with an **ESP32**, **ESP32-C3 SuperMini**, or **NodeMCU
 
 | Component | Classic ESP32 | ESP32-C3 SuperMini | NodeMCU ESP8266 |
 | :--- | :--- | :--- | :--- |
-| **Code Folder** | `ESP32_MP3_Player` | `ESP32_C3_SuperMini_MP3_Player` | `ESP8266_MP3_Player` |
+| **Code Folder** | `Code_for_ESP32` | `Code_for_ESP32_C3_SuperMini` | `Code_for_ESP8266` |
 | **OLED VCC / GND** | `3V3` / `GND` | `3V3` / `GND` | `3V3` / `GND` |
 | **OLED SDA / SCL** | `GPIO 21` / `GPIO 22` | `GPIO 5` / `GPIO 6` | `D2` / `D1` |
 | **DFPlayer VCC / GND** | `5V (VIN)` / `GND` | `5V` / `GND` | `5V (VIN)` / `GND` |
@@ -114,7 +114,7 @@ Search for and install these via the **Arduino IDE Library Manager**:
    https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
    ```
 2. Go to **Tools → Board → Boards Manager**, search for **`arduino-pico`**, and install **Raspberry Pi Pico/RP2040/RP2350** by Earle F. Philhower, III.
-3. Open `XIAO_RP2040_MP3_Player/XIAO_RP2040_MP3_Player.ino`.
+3. Open `Code_for_XIAO_RP2040_Plus/Code_for_XIAO_RP2040_Plus.ino`.
 4. Select **Tools → Board → Raspberry Pi RP2040 Boards → Seeed XIAO RP2040**.
 5. Select your COM Port and click **Upload**. *(If the port doesn't show up, hold the BOOT button while plugging in the USB cable, then click Upload).*
 
